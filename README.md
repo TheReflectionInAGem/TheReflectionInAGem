@@ -27,3 +27,6 @@
 <p align="center">
   ♡ thank you for stopping by ♡
 </p>
+<p align="center">
+  ୨୧ ─────── ♡ ─────── ୨୧
+</p>
