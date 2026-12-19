@@ -13,20 +13,31 @@
 - ♡ hello! welcome to my profile
 - 🧁 I love drawing
 - 🪽 currently working on a project
-- 🍓 I love interacting! 
-
+- 🍓 I love interacting!
+  
 ### ♡ my interests
-
+<p align="center">
+  visitors ♡
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=E8AFC5&style=flat-square&label=visitors" />
+</p>
 - digital art
 - animation
 - games
 - music
+### 🧁 currently loving
+
+♡ pink things
+
+♡ nostalgic games
+
+♡ digital art
+
+♡ music & animation
+
+<p align="center">
+  ୨୧ thank you for visiting! ୨୧
+</p>
+
 
 ### ୨୧ thanks for visiting!
 
-<p align="center">
-  ♡ thank you for stopping by ♡
-</p>
-<p align="center">
-  ୨୧ ─────── ♡ ─────── ୨୧
-</p>
