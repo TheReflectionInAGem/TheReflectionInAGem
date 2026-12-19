@@ -18,7 +18,7 @@
 ### ♡ my interests
 <p align="center">
   visitors ♡
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=E8AFC5&style=flat-square&label=visitors" />
+  <img src="https://komarev.com/ghpvc/?username=AReflectionInAGem&color=E8AFC5&style=flat-square&label=visitors" />
 </p>
 - digital art
 - animation
