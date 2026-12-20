@@ -39,6 +39,7 @@
 ♡ digital art
 
 ♡ music & animation
+
 <img src="Heart gif.gif" width="50">
 <p align="center">
   ୨୧ thank you for visiting! ୨୧
