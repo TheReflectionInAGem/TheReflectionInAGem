@@ -27,7 +27,9 @@
 - games
 - music
 
-### 🧁 currently loving
+### 🧁 currently loving <p align="center">
+  <img src="heart gif.gif" width="200">
+</p>
 
 ♡ pink things
 
@@ -40,7 +42,9 @@
 <p align="center">
   ୨୧ thank you for visiting! ୨୧
 </p>
-
+<p align="center">
+  <img src="heartgif1.gif" width="200">
+</p>
 
 ### ୨୧ thanks for visiting!
 
