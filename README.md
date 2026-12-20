@@ -44,10 +44,6 @@
 <img src="Heart gif.gif" width="50">
 <p align="center">
   ୨୧ thank you for visiting! ୨୧
-</p>
-<p align="center">
-  <img src="heartgif1.gif" width="200">
-</p>
 
 ### ୨୧ thanks for visiting!
 
