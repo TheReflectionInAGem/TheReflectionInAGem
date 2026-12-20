@@ -14,7 +14,9 @@
 - 🧁 I love drawing
 - 🪽 currently working on a project
 - 🍓 I love interacting!
-  
+  <p align="center">
+  <img src="bow_gif.gif" width="200">
+</p>
 ### ♡ my interests
 <p align="center">
   visitors ♡
