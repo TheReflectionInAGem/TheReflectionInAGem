@@ -30,9 +30,7 @@
 - games
 - music
 
-### 🧁 currently loving <p align="center">
-  <img src="heart gif.gif" width="200">
-</p>
+### 🧁 currently loving 
 
 ♡ pink things
 
@@ -41,7 +39,7 @@
 ♡ digital art
 
 ♡ music & animation
-
+<img src="Bow_gif.gif" width="50">
 <p align="center">
   ୨୧ thank you for visiting! ୨୧
 </p>
