@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="a74c0ba775f5f9643e58f9ffc06458d3.jpg" width="100%">
+</p>
+
 # ୨୧ welcome ♡
 
 <p align="center">
